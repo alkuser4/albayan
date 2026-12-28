@@ -12,7 +12,7 @@
 
 البيان برنامج لويندوز يجمع عدة موديلات ذكاء اصطناعي في فريق واحد. موديل مدير يخطط ويوزّع العمل، وموديلات عاملة تنفّذه، وأنت توافق على ما يمس جهازك.
 
-<a href="media/albayan-ar.mp4"><img src="media/preview-ar.webp" alt="شاهد فيديو التعريف بالبيان" width="100%"></a>
+<a href="https://cdn.jsdelivr.net/gh/alkuser4/albayan@main/media/albayan-ar.mp4"><img src="media/preview-ar.webp" alt="شاهد فيديو التعريف بالبيان" width="100%"></a>
 
 اضغط المعاينة لفتح الفيديو كاملًا مع الصوت (48 ثانية).
 
@@ -63,7 +63,7 @@
 
 Al-Bayan is a Windows app that turns several AI models into one team. A manager model plans and shares out the work, worker models do it, and you approve anything that touches your PC.
 
-<a href="media/albayan-en.mp4"><img src="media/preview-en.webp" alt="Watch the Al-Bayan introduction video" width="100%"></a>
+<a href="https://cdn.jsdelivr.net/gh/alkuser4/albayan@main/media/albayan-en.mp4"><img src="media/preview-en.webp" alt="Watch the Al-Bayan introduction video" width="100%"></a>
 
 Click the preview to open the full video with sound (48 seconds).
 
